@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# API keys
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private documents
+data/contracts/
+
+# Vector database
+chroma_db/
